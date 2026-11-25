@@ -3,9 +3,12 @@
   "editor.fontSize": 18,
   "files.exclude": {
     "**/__pycache__/": true,
+    "**/.pytest_cache/": true,
+    "**/.mypy_cache/": true,
+    "**/.ruff_cache/": true,
     "**/._.ini*": true,
     "**/*.o": true,
-    "**/.vscode/": true
+    "**/.vscode/": true,
   },
   "explorer.confirmDelete": false,
   "workbench.editor.highlightModifiedTabs": true,
@@ -13,18 +16,40 @@
   "workbench.startupEditor": "newUntitledFile",
   "terminal.integrated.defaultProfile.windows": "PowerShell",
   "editor.suggestSelection": "first",
-  "workbench.colorTheme": "Monokai Pro (Filter Spectrum)",
-  "workbench.iconTheme": "Monokai Pro (Filter Spectrum) Icons",
+  "workbench.colorTheme": "Catppuccin Mocha",
+  "workbench.iconTheme": "catppuccin-perfect-mocha",
   "editor.lineNumbers": "relative",
   "terminal.integrated.fontSize": 14,
-  "C_Cpp.default.cppStandard": "c++17",
   "telemetry.telemetryLevel": "off",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "workbench.activityBar.location": "top",
+  "workbench.editor.empty.hint": "hidden",
+  "files.autoSave": "afterDelay",
+  // --------------------
+
+  // --- Editor enhancements ---
+  "editor.stickyScroll.enabled": true,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": true,
+  "editor.guides.highlightActiveIndentation": true,
+  "editor.smoothScrolling": true,
+  "terminal.integrated.cursorBlinking": true,
+  "editor.renderWhitespace": "selection",
+  // --------------------
+
+  // --- File hygiene ---
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+  "[markdown]": {
+    "files.trimTrailingWhitespace": false,
+  },
   // --------------------
 
   // --- Font ---
-  // "editor.fontFamily": "CaskaydiaCove Nerd Font",
+  "editor.fontFamily": "CaskaydiaCove Nerd Font",
   // "editor.fontFamily": "MonoLisa Nerd Font Medium",
-  "editor.fontFamily": "Cascadia Mono PL",
+  // "editor.fontFamily": "Cascadia Mono PL",
   "terminal.integrated.fontFamily": "CaskaydiaCove Nerd Font",
   // "editor.fontLigatures": true,
   "editor.fontLigatures": "'calt', 'ss01'",
@@ -49,8 +74,15 @@
   // --- Vim ---
   "vim.handleKeys": {
     "<S-k>": false,
-    "<C-n>": false
+    "<C-n>": false,
+    "<C-i>": false,
+    "<C-p>": false,
   },
+  // --------------------
+
+  // --- Git ---
+  "git.ignoreMissingGitWarning": true,
+  "git.openRepositoryInParentFolders": "never",
   // --------------------
 
   // --- Git lens ---
@@ -59,42 +91,43 @@
   "gitlens.currentLine.enabled": false,
   // --------------------
 
+  // --- GitHub Copilot ---
+  "github.copilot.nextEditSuggestions.enabled": true,
+  // --------------------
+
   // --- Default formatter ---
-  "[typescript]": {
+  "[typescript][typescriptreact][javascript][javascriptreact][css][jsonc]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.formatOnSave": true,
     "editor.tabSize": 2,
-    "editor.indentSize": "tabSize"
-  },
-  "[javascript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.formatOnSave": true,
-    "editor.tabSize": 2,
-    "editor.indentSize": "tabSize"
+    "editor.indentSize": "tabSize",
   },
   "[html]": {
     "editor.defaultFormatter": "vscode.html-language-features",
     // "editor.formatOnSave": true,
     "editor.tabSize": 2,
-    "editor.indentSize": "tabSize"
+    "editor.indentSize": "tabSize",
   },
-  "[css]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.formatOnSave": true,
-    "editor.tabSize": 2,
-    "editor.indentSize": "tabSize"
-  },
-  "[jsonc]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.formatOnSave": true,
-    "editor.tabSize": 2,
-    "editor.indentSize": "tabSize"
-  },
+  // --------------------
+
+  // --- C/C++ ---
+  "C_Cpp.default.cppStandard": "c++17",
+  // --------------------
+
+  // --- Python ---
+  "python.analysis.typeCheckingMode": "standard",
+  // --------------------
 
   // --- Latex ---
   "latex-workshop.latex.outDir": "%DIR%/out",
-  "ltex.language": "it",
+  "ltex.language": "auto",
   // --------------------
 
-  "workbench.activityBar.visible": false
+  // --- SSH ---
+  "remote.SSH.remotePlatform": {
+    "3.125.78.80": "linux",
+    "91.199.227.82": "linux",
+    "10.0.0.1": "linux",
+  },
+  // --------------------
 }
