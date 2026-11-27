@@ -34,8 +34,10 @@ gvim
 htop
 i3-wm
 inotify-tools
+intel-media-driver
 jdk21-openjdk
 less
+libva-utils
 linux
 linux-firmware-intel
 linux-firmware-realtek
@@ -46,6 +48,7 @@ maim
 man-db
 maven
 mesa-utils
+moonlight-qt
 mpv
 ncdu
 neovim
