@@ -5,8 +5,6 @@
 # Remember to add to visudo:
 # redyz ALL=(ALL) NOPASSWD: /usr/bin/tlp bat, /usr/bin/tlp ac, /usr/bin/tee /etc/tlp.d/99-mode.conf
 
-BRIGHTNESS_LOW=35%
-BRIGHTNESS_HIGH=75%
 MODE_FILE="/etc/tlp.d/99-mode.conf"
 
 refresh_powerdot() {
@@ -15,9 +13,6 @@ refresh_powerdot() {
 
 if grep -q "TLP_PROFILE_DEFAULT=BAT" "$MODE_FILE" 2>/dev/null; then
   echo "[INFO] Disabling power saving mode..."
-
-  brightnessctl set "$BRIGHTNESS_HIGH"
-
   echo "[INFO] Switching TLP to AC mode..."
 
   echo -e "TLP_AUTO_SWITCH=0\nTLP_PROFILE_DEFAULT=AC" \
@@ -30,9 +25,6 @@ if grep -q "TLP_PROFILE_DEFAULT=BAT" "$MODE_FILE" 2>/dev/null; then
   notify-send "Power saving disabled"
 else
   echo "[INFO] Enabling power saving mode..."
-
-  brightnessctl set "$BRIGHTNESS_LOW"
-
   echo "[INFO] Switching TLP to battery mode..."
 
   echo -e "TLP_AUTO_SWITCH=0\nTLP_PROFILE_DEFAULT=BAT" \
